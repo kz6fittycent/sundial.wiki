@@ -3,8 +3,8 @@
 Start with the log:
 
 ```sh
+sudo journalctl -u sundial --since today     # .deb, .rpm or source install
 sudo snap logs sundial -n 100                # snap
-sudo journalctl -u sundial --since today     # source install
 ```
 
 ## The page won't open
@@ -43,6 +43,10 @@ Run `sudo sundial check-config`, and look for `config not reloaded` in the log. 
 ## The child can't sign in
 
 `sudo sundial status` gives the reason. To let them in, run `sudo sundial grant kid 30`. If the login screen says Sundial can't read its settings, fix what `check-config` reports.
+
+## The server shows the computer offline
+
+Look for `server link:` in the computer's log. Limits keep working while it's offline; changes made on the server are applied when it reconnects, unless they expired. If the server's certificate changed, pair again: see [[Sundial Server]].
 
 ## History disappeared
 

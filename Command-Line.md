@@ -16,6 +16,8 @@ These need root and a running daemon, except `check-config` and `passwd`, which 
 | `sudo sundial passwd mom` | Add or change a parent login |
 | `sudo sundial passwd mom --stdin` | The same, reading the password from standard input |
 | `sudo sundial passwd mom --delete` | Remove a login |
+| `sudo sundial pair ADDRESS CODE` | Connect to a [[Sundial Server]] (the code comes from the server) |
+| `sudo sundial unpair` | Disconnect from the server; limits stay in force |
 
 Times are 24-hour `HH:MM`. A time that has already passed today means tomorrow.
 

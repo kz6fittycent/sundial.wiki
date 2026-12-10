@@ -5,6 +5,7 @@
 - [Configuration](Configuration)
 - [Parent Web Page](Parent-Web-Page)
 - [Command Line](Command-Line)
+- [Sundial Server](Sundial-Server)
 - [Rules](Rules)
 - [Activity Tracking](Activity-Tracking)
 - [What Your Child Sees](What-Your-Child-Sees)

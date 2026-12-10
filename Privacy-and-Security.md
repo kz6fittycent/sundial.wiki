@@ -8,7 +8,7 @@
 
 This is in `/var/lib/sundial`, which only root can read. Window titles can be personal, for example the name of a video or page. Consider telling your child what is recorded.
 
-Sundial contains no telemetry or cloud service. The web page talks directly to the computer.
+Sundial contains no telemetry or cloud service. The web page talks directly to the computer. A [[Sundial Server]] is optional and self-hosted: if you pair one, the computer sends it status and activity, and location only if a parent turns location on there.
 
 ## The web page
 
